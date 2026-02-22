@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "demka1", "demka1.csproj", "{6BFED37C-12FE-4FDC-A182-5B91AD40199A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "demka1.Tests", "..\demka1.Tests\demka1.Tests.csproj", "{8541F528-7A0F-4243-80BB-E6E2557FFF5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BFED37C-12FE-4FDC-A182-5B91AD40199A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BFED37C-12FE-4FDC-A182-5B91AD40199A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BFED37C-12FE-4FDC-A182-5B91AD40199A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BFED37C-12FE-4FDC-A182-5B91AD40199A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8541F528-7A0F-4243-80BB-E6E2557FFF5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8541F528-7A0F-4243-80BB-E6E2557FFF5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8541F528-7A0F-4243-80BB-E6E2557FFF5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8541F528-7A0F-4243-80BB-E6E2557FFF5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4A78D44E-E248-4F24-8C83-A86A9AAE1F30}
+	EndGlobalSection
+EndGlobal
